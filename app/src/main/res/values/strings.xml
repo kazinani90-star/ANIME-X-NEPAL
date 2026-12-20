@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Anime X Nepal</string>
+    <string name="assistant_title">ANIME X NEPAL</string>
+    <string name="assistant_tagline">AI Female Voice Companion</string>
+    <string name="status_online">Online</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_error">Connection issue</string>
+    <string name="cta_start_voice_call">Start Voice Call</string>
+    <string name="cta_text_chat">Text Chat</string>
+    <string name="cta_settings">Settings</string>
+    <string name="cta_end_call">End Call</string>
+    <string name="cta_stop_speaking">Interrupt</string>
+    <string name="cta_mute">Mute</string>
+    <string name="cta_unmute">Unmute</string>
+    <string name="cta_grant_mic">Allow Microphone</string>
+    <string name="mic_permission_rationale">Microphone access lets you talk naturally in real time with Anime X Nepal.</string>
+    <string name="welcome_message">Namaste! I\'m your Anime X Nepal AI companion. Speak or type in English, Hindi, or Nepali anytime.</string>
+    <string name="cd_avatar">Anime X Nepal animated female avatar</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_voice_input">Voice input</string>
+    <string name="cd_speak_message">Speak message aloud</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_mute_mic">Toggle microphone mute</string>
+    <string name="cd_end_call">End voice call</string>
+    <string name="cd_interrupt">Stop speaking and listen</string>
+    <string name="cd_start_call">Start voice call</string>
+    <string name="settings_title">Voice &amp; AI Studio</string>
+    <string name="chat_title">Smart AI Chat</string>
+    <string name="chat_hint">Ask in English, Hindi, or Nepali…</string>
+    <string name="error_empty_response">I didn\'t catch a reply from AI. Please try again.</string>
+    <string name="error_timeout">That took too long. Please check your connection and try again.</string>
+</resources>

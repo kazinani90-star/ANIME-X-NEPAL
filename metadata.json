@@ -1,0 +1,6 @@
+{
+  "name": "Anime X Nepal",
+  "description": "Multilingual AI female voice assistant with an expressive anime avatar, real-time voice calls, and Hindi, English, and Nepali support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
